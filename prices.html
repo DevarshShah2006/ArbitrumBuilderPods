@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arbitrum Explorer - Live Prices</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">⚡ Arbitrum Explorer</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="concepts.html">Concepts</a></li>
+                <li><a href="prices.html" class="active">Live Prices</a></li>
+                <li><a href="simulator.html">Block Simulator</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="prices-hero">
+        <div class="container">
+            <h1>Live Cryptocurrency Prices</h1>
+            <p>Real-time market data from CoinGecko</p>
+            <button id="refreshBtn" class="refresh-btn">🔄 Refresh Prices</button>
+        </div>
+    </section>
+
+    <section class="prices-section">
+        <div class="container">
+            <div id="pricesGrid" class="prices-grid">
+                <div class="loading">Loading prices...</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>Built by Devarsh | <a href="https://github.com/yourusername/ArbitrumBuilderPods" target="_blank">GitHub</a> | Arbitrum Builder Pods</p>
+        </div>
+    </footer>
+
+    <script src="prices.js"></script>
+</body>
+</html>

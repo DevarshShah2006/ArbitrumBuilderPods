@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arbitrum Explorer - Block Simulator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">⚡ Arbitrum Explorer</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="concepts.html">Concepts</a></li>
+                <li><a href="prices.html">Live Prices</a></li>
+                <li><a href="simulator.html" class="active">Block Simulator</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="simulator-hero">
+        <div class="container">
+            <h1>Blockchain Mining Simulator</h1>
+            <p>Experience proof-of-work and chain immutability in action</p>
+        </div>
+    </section>
+
+    <section class="simulator-section">
+        <div class="container">
+            <div class="block-container">
+                <div class="block" id="block1">
+                    <h3>Block #1</h3>
+                    <div class="block-field">
+                        <label>Block Data:</label>
+                        <input type="text" id="data1" value="Genesis Block" />
+                    </div>
+                    <div class="block-field">
+                        <label>Previous Hash:</label>
+                        <input type="text" id="prevHash1" value="0000000000000000" readonly />
+                    </div>
+                    <div class="block-field">
+                        <label>Nonce:</label>
+                        <input type="number" id="nonce1" value="0" readonly />
+                    </div>
+                    <div class="block-field">
+                        <label>Hash:</label>
+                        <input type="text" id="hash1" readonly />
+                    </div>
+                    <button class="mine-btn" onclick="mineBlock(1)">⛏️ Mine Block</button>
+                    <div class="status" id="status1"></div>
+                </div>
+
+                <div class="chain-arrow">⬇️</div>
+
+                <div class="block" id="block2">
+                    <h3>Block #2</h3>
+                    <div class="block-field">
+                        <label>Block Data:</label>
+                        <input type="text" id="data2" value="Transaction: Alice -> Bob 1 ETH" />
+                    </div>
+                    <div class="block-field">
+                        <label>Previous Hash:</label>
+                        <input type="text" id="prevHash2" readonly />
+                    </div>
+                    <div class="block-field">
+                        <label>Nonce:</label>
+                        <input type="number" id="nonce2" value="0" readonly />
+                    </div>
+                    <div class="block-field">
+                        <label>Hash:</label>
+                        <input type="text" id="hash2" readonly />
+                    </div>
+                    <button class="mine-btn" onclick="mineBlock(2)">⛏️ Mine Block</button>
+                    <div class="status" id="status2"></div>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <h3>💡 How It Works</h3>
+                <ul>
+                    <li>Click "Mine Block" to find a nonce that produces a hash starting with "00"</li>
+                    <li>Block 2's "Previous Hash" automatically links to Block 1's hash</li>
+                    <li>Try changing Block 1's data after mining - Block 2 becomes invalid!</li>
+                    <li>This demonstrates blockchain immutability - changing history breaks the chain</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>Built by Devarsh | <a href="https://github.com/yourusername/ArbitrumBuilderPods" target="_blank">GitHub</a> | Arbitrum Builder Pods</p>
+        </div>
+    </footer>
+
+    <script src="simulator.js"></script>
+</body>
+</html>
